@@ -1,0 +1,13 @@
+# requirements.txt
+playwright==1.40.0
+playwright-stealth==1.0.6
+aiohttp==3.9.1
+aiofiles==23.2.1
+pandas==2.1.4
+numpy==1.25.2
+requests==2.31.0
+asyncio-semaphore==0.12.1
+python-dotenv==1.0.0
+tqdm==4.66.1
+matplotlib==3.8.2
+seaborn==0.13.0
